@@ -10,13 +10,18 @@
         Console.WriteLine($"Tilpums: {box2.Volume()}");
         Console.WriteLine($"Virsmas laukums: {box2.Area()}\n");
 
-        Box bigBox = box2.BiggerBox();
+        Box bigBox = new Box(2, 3, 4);
+        bigBox = bigBox.BiggerBox();
         Console.WriteLine($"Tilpums: {bigBox.Volume()}");
         Console.WriteLine($"Virsmas laukums: {bigBox.Area()}\n");
 
-        Box smallBox = box2.SmallerBox();
+        Box smallBox = new Box(2, 3, 4);
+        smallBox = smallBox.SmallerBox();
         Console.WriteLine($"Tilpums: {smallBox.Volume()}");
         Console.WriteLine($"Virsmas laukums: {smallBox.Area()}\n");
+
+        Console.WriteLine(smallBox.Nests(bigBox));
+        Console.WriteLine(bigBox.Nests(smallBox));
 
         Box box3 = new Box(-5.0);
         Console.WriteLine($"Tilpums: {box3.Volume()}");
@@ -131,5 +136,8 @@ class Box
     {
         return new Box(Width - Width * 0.25, Height - Height * 0.25, Length - Length * 0.25);
     }
-
+    public bool Nests(Box outsideBox)
+    {
+        return Width <= outsideBox.Width && Height <= outsideBox.Height && Length <= outsideBox.Length;
+    }
 }
