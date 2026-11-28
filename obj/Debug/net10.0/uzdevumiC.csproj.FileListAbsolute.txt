@@ -1,0 +1,15 @@
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.AssemblyInfoInputs.cache
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.AssemblyInfo.cs
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.csproj.CoreCompileInputs.cache
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.sourcelink.json
+C:\Users\lynx\Documents\uzdevumiC\bin\Debug\net10.0\uzdevumiC.exe
+C:\Users\lynx\Documents\uzdevumiC\bin\Debug\net10.0\uzdevumiC.deps.json
+C:\Users\lynx\Documents\uzdevumiC\bin\Debug\net10.0\uzdevumiC.runtimeconfig.json
+C:\Users\lynx\Documents\uzdevumiC\bin\Debug\net10.0\uzdevumiC.dll
+C:\Users\lynx\Documents\uzdevumiC\bin\Debug\net10.0\uzdevumiC.pdb
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.dll
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\refint\uzdevumiC.dll
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.pdb
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\uzdevumiC.genruntimeconfig.cache
+C:\Users\lynx\Documents\uzdevumiC\obj\Debug\net10.0\ref\uzdevumiC.dll
