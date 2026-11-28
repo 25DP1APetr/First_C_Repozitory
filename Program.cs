@@ -90,7 +90,18 @@ class Box
     }
     public double Area()
     {
-        return 2 * (Width * Height + Height * Length + Length * Width);
+        return 2 * (FaceArea() + TopArea() + SideArea());
     }
-    
+    private double FaceArea()
+    {
+        return Width * Height;
+    }
+    private double TopArea()
+    {
+        return Height * Length;
+    }
+    private double SideArea()
+    {
+        return Length * Width;
+    }
 }
