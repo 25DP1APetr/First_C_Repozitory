@@ -2,7 +2,7 @@
 {
     static void Main()
     {
-        Box box1 = new Box(5.0);
+        Box box1 = new Box(8.0);
         Console.WriteLine($"Tilpums: {box1.Volume()}");
         Console.WriteLine($"Virsmas laukums: {box1.Area()}\n");
     
@@ -10,9 +10,18 @@
         Console.WriteLine($"Tilpums: {box2.Volume()}");
         Console.WriteLine($"Virsmas laukums: {box2.Area()}\n");
 
+        Box bigBox = box2.BiggerBox();
+        Console.WriteLine($"Tilpums: {bigBox.Volume()}");
+        Console.WriteLine($"Virsmas laukums: {bigBox.Area()}\n");
+
+        Box smallBox = box2.SmallerBox();
+        Console.WriteLine($"Tilpums: {smallBox.Volume()}");
+        Console.WriteLine($"Virsmas laukums: {smallBox.Area()}\n");
+
         Box box3 = new Box(-5.0);
         Console.WriteLine($"Tilpums: {box3.Volume()}");
         Console.WriteLine($"Virsmas laukums: {box3.Area()}\n");
+
     }
 }
 class Box
@@ -114,4 +123,13 @@ class Box
         Height = oldBox.Height;
         Length = oldBox.Length;
     }
+    public Box BiggerBox()
+    {
+        return new Box(Width * 1.25, Height * 1.25, Length * 1.25);
+    }
+    public Box SmallerBox()
+    {
+        return new Box(Width - Width * 0.25, Height - Height * 0.25, Length - Length * 0.25);
+    }
+
 }
